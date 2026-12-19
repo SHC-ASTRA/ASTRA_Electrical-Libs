@@ -1,0 +1,5 @@
+{
+"description": "LSM6DSO32 6-Axis IMU in SPI mode with up to 6664 Hz polling and a I2C sensor hub.",
+"keywords": "LSM6DSO32 6-Axis IMU up to 6664 Hz",
+"fields": {}
+}
