@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ASTRA_Global_Footprints:ESP32-S2_ASTRA"
+		(property "Footprint" "Footprints:ESP32-S2_ASTRA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1092,7 +1092,7 @@
 			(pin passive line
 				(at -16.51 -62.23 0)
 				(length 3.81)
-				(name "VIN_PIN"
+				(name "VIN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1164,7 +1164,7 @@
 			(pin passive line
 				(at 16.51 -21.59 180)
 				(length 3.81)
-				(name "GPIO_46"
+				(name "GPI_46"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1182,7 +1182,7 @@
 			(pin passive line
 				(at 16.51 -24.13 180)
 				(length 3.81)
-				(name "GPIO_45"
+				(name "(BS)GPIO_45"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1344,7 +1344,7 @@
 			(pin passive line
 				(at 16.51 -46.99 180)
 				(length 3.81)
-				(name "GPIO_34"
+				(name "LED/34"
 					(effects
 						(font
 							(size 1.27 1.27)
